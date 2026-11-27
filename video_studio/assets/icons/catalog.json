@@ -1,0 +1,142 @@
+{
+  "schema_version": "5.3",
+  "description": "Kho logo thương hiệu và biểu tượng kỹ thuật dùng chung cho Hatakey Video Studio (V5.2). Director tra cứu tên icon hợp lệ tại đây; người dùng có thể thả đè file .svg hoặc .png cùng tên vào video_studio/assets/icons/ để thay thế ngay.",
+  "icons": {
+    "claude": {
+      "file": "claude.svg",
+      "category": "brand",
+      "label": "Claude",
+      "brand_color": "#D97757",
+      "bg_color": "#231714",
+      "status": "official_svg",
+      "source": "simple-icons (claude)"
+    },
+    "altium": {
+      "file": "altium.svg",
+      "category": "brand",
+      "label": "Altium",
+      "brand_color": "#D4B978",
+      "bg_color": "#1C1911",
+      "status": "placeholder_badge",
+      "source": "monogram_placeholder (drop-in replace with official altium.svg or altium.png)"
+    },
+    "kicad": {
+      "file": "kicad.svg",
+      "category": "brand",
+      "label": "KiCad",
+      "brand_color": "#314CB0",
+      "bg_color": "#F3F7FF",
+      "status": "official_svg",
+      "source": "iconify (simple-icons:kicad)",
+      "name": "kicad",
+      "path": "video_studio/assets/icons/kicad.svg",
+      "source_url": "https://api.iconify.design/simple-icons/kicad.svg?width=256&height=256",
+      "license": "CC0-1.0 (Simple Icons via Iconify)",
+      "fetched_at": "2026-11-26T02:29:31+00:00"
+    },
+    "stm32": {
+      "file": "stm32.svg",
+      "category": "brand",
+      "label": "STM32",
+      "brand_color": "#03234B",
+      "bg_color": "#F3F7FF",
+      "status": "official_svg",
+      "source": "simple-icons (stmicroelectronics)"
+    },
+    "esp32": {
+      "file": "esp32.svg",
+      "category": "brand",
+      "label": "ESP32",
+      "brand_color": "#E7352C",
+      "bg_color": "#FFF5F5",
+      "status": "official_svg",
+      "source": "simple-icons (espressif)"
+    },
+    "github": {
+      "file": "github.svg",
+      "category": "brand",
+      "label": "GitHub",
+      "brand_color": "#FFFFFF",
+      "bg_color": "#161B22",
+      "status": "official_svg",
+      "source": "simple-icons (github)"
+    },
+    "mcp": {
+      "file": "mcp.svg",
+      "category": "brand",
+      "label": "MCP",
+      "brand_color": "#00E5FF",
+      "bg_color": "#0B2034",
+      "status": "official_svg",
+      "source": "simple-icons (modelcontextprotocol)"
+    },
+    "pcb_chip": {
+      "file": "pcb_chip.svg",
+      "category": "tech",
+      "label": "PCB / IC",
+      "brand_color": "#00E5FF",
+      "bg_color": "#0B1B30",
+      "status": "tech_svg",
+      "source": "hatakey_vector"
+    },
+    "schematic": {
+      "file": "schematic.svg",
+      "category": "tech",
+      "label": "Schematic",
+      "brand_color": "#00E5FF",
+      "bg_color": "#0B1B30",
+      "status": "tech_svg",
+      "source": "hatakey_vector"
+    },
+    "gerber": {
+      "file": "gerber.svg",
+      "category": "tech",
+      "label": "Gerber",
+      "brand_color": "#22E58B",
+      "bg_color": "#0B1F24",
+      "status": "tech_svg",
+      "source": "hatakey_vector"
+    },
+    "terminal": {
+      "file": "terminal.svg",
+      "category": "tech",
+      "label": "Terminal",
+      "brand_color": "#00E5FF",
+      "bg_color": "#081426",
+      "status": "tech_svg",
+      "source": "hatakey_vector"
+    },
+    "warning": {
+      "file": "warning.svg",
+      "category": "tech",
+      "label": "Warning",
+      "brand_color": "#FFD400",
+      "bg_color": "#261614",
+      "status": "tech_svg",
+      "source": "hatakey_vector"
+    },
+    "check_shield": {
+      "file": "check_shield.svg",
+      "category": "tech",
+      "label": "Verified",
+      "brand_color": "#22E58B",
+      "bg_color": "#0B241A",
+      "status": "tech_svg",
+      "source": "hatakey_vector"
+    },
+    "anthropic": {
+      "name": "anthropic",
+      "file": "anthropic.svg",
+      "path": "video_studio/assets/icons/anthropic.svg",
+      "category": "brand",
+      "label": "Anthropic",
+      "brand_color": "#FFFFFF",
+      "bg_color": "#131D2E",
+      "status": "official_svg",
+      "source": "iconify (simple-icons:anthropic)",
+      "source_url": "https://api.iconify.design/simple-icons/anthropic.svg?width=256&height=256",
+      "license": "CC0-1.0 (Simple Icons via Iconify)",
+      "fetched_at": "2026-11-26T02:29:48+00:00"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "6.0",
+  "policy": "NO_CODE_SYNTHESIS — Tuyệt đối không tự sinh nhạc nền BGM bằng code. Thả file nhạc miễn phí bản quyền thật (.mp3 hoặc .wav) vào thư mục video_studio/assets/bgm/ và điền tên file vào trường 'file' bên dưới.",
+  "moods": {
+    "tech_pulse": {
+      "file": null,
+      "status": "empty",
+      "description": "Nhịp công nghệ năng động — phù hợp video AI, chip mới, phần cứng tốc độ cao",
+      "recommended_filenames": [
+        "tech_pulse.mp3",
+        "tech_pulse.wav"
+      ],
+      "license": ""
+    },
+    "lab_groove": {
+      "file": null,
+      "status": "empty",
+      "description": "Nhịp phòng lab kỹ thuật tươi sáng — phù hợp định dạng 'Hatakey Mổ Xẻ' tại bàn kỹ thuật",
+      "recommended_filenames": [
+        "lab_groove.mp3",
+        "lab_groove.wav"
+      ],
+      "license": ""
+    },
+    "editorial_clean": {
+      "file": null,
+      "status": "empty",
+      "description": "Nhạc tạp chí sạch gọn — phù hợp theme light_editorial & giải thích đại chúng",
+      "recommended_filenames": [
+        "editorial_clean.mp3",
+        "editorial_clean.wav"
+      ],
+      "license": ""
+    },
+    "tension_build": {
+      "file": null,
+      "status": "empty",
+      "description": "Nhịp dẫn tò mò / kịch tính nhẹ — phù hợp bóc lỗi, sự cố phần cứng, đồ điện tử siêu rẻ",
+      "recommended_filenames": [
+        "tension_build.mp3",
+        "tension_build.wav"
+      ],
+      "license": ""
+    }
+  }
+}

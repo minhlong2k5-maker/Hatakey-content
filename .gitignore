@@ -1,0 +1,32 @@
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+.env
+node_modules/
+video_studio/assets/cache/
+video_studio/assets/broll/cache/
+video_studio/assets/broll/pexels_cache/
+video_studio/hyperframes/node_modules/
+video_studio/hyperframes/dist/
+video_studio/hyperframes/.cache/
+video_studio/output/**/tmp/
+video_studio/output/**/qa/test_*
+
+# Thành phẩm, bản lưu cũ (chỉ giữ cục bộ)
+output/
+video_studio/output/*
+!video_studio/output/.gitkeep
+_backup_old/
+scripts/output/
+scripts/assets/
+
+# Ảnh/video tải từ bài nguồn (bản quyền bên thứ ba) — chỉ giữ logo thương hiệu
+assets/*
+!assets/brand/
+
+# File khóa của Word và khóa bí mật
+~$*
+.env.*
+!.env.example

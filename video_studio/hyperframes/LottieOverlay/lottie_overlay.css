@@ -1,0 +1,31 @@
+/* Hatakey Video Studio V5.3 — LottieOverlay (đồng bộ từng frame qua goToAndStop, nằm gọn trong #content-stage) */
+.lottie-overlay {
+  position: absolute;
+  z-index: 42;
+  width: 220px;
+  height: 220px;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: center center;
+  will-change: transform, opacity;
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.45));
+}
+.lottie-overlay svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+.lottie-pos-top_right {
+  top: 44px;
+  right: 48px;
+}
+.lottie-pos-center {
+  top: 50%;
+  left: 50%;
+}
+.lottie-pos-above_title {
+  top: 48px;
+  left: 50%;
+}

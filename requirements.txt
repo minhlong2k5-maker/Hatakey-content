@@ -1,0 +1,9 @@
+requests>=2.31.0
+urllib3>=2.0.0
+certifi
+python-docx>=1.1.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+edge-tts==7.3.1
+yt-dlp
+# Video V3 motion graphics (Manim/Pillow): xem video_studio/requirements-video.txt

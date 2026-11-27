@@ -1,0 +1,74 @@
+{
+  "schema_version": "6.0",
+  "description": "Danh mục 8 nhóm SFX CC0 cho Hatakey Video Studio V6 (bắt buộc tuân thủ R8: tối đa 1 SFX / 4.0s). Có thể thay thế bằng file .wav/.mp3 CC0 thật cùng tên trong video_studio/assets/sfx/.",
+  "callout_to_sfx": {
+    "callout_pin": "data_blip",
+    "magnifier_loupe": "ui_click_crisp",
+    "full_bleed_pan": "whoosh_tech",
+    "radar_ring": "data_blip",
+    "rect_zoom": "ui_click_crisp",
+    "split_compare": "wipe_digital",
+    "diagram_build": "reveal_chime",
+    "counter_card": "counter_tick",
+    "transition": "whoosh_tech",
+    "outro": "outro_ding"
+  },
+  "groups": {
+    "data_blip": {
+      "file": "pop.wav",
+      "preferred_file": "data_blip.wav",
+      "volume_db": -19.0,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Gọi tên linh kiện cụ thể (callout_pin) hoặc định vị khu vực (radar_ring)"
+    },
+    "ui_click_crisp": {
+      "file": "tick.wav",
+      "preferred_file": "ui_click_crisp.wav",
+      "volume_db": -19.0,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Phóng đại kính lúp (magnifier_loupe), khoanh khung (rect_zoom), tương tác cursor_click"
+    },
+    "whoosh_tech": {
+      "file": "whoosh.wav",
+      "preferred_file": "whoosh_tech.wav",
+      "volume_db": -18.5,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Mở Hook, chuyển chặng lớn, toàn cảnh full_bleed_pan"
+    },
+    "wipe_digital": {
+      "file": "whoosh.wav",
+      "preferred_file": "wipe_digital.wav",
+      "volume_db": -19.0,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Chuyển cảnh wipe_tech hoặc so sánh split_compare"
+    },
+    "pop_soft": {
+      "file": "pop.wav",
+      "preferred_file": "pop_soft.wav",
+      "volume_db": -20.0,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Bật thẻ điểm nhấn hoặc thanh terminal_toast"
+    },
+    "counter_tick": {
+      "file": "tick.wav",
+      "preferred_file": "counter_tick.wav",
+      "volume_db": -20.0,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Nhịp đếm số liệu trên thẻ counter_card (R7)"
+    },
+    "reveal_chime": {
+      "file": "chime.wav",
+      "preferred_file": "reveal_chime.wav",
+      "volume_db": -18.5,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Mở giải pháp hoặc chốt sơ đồ diagram_build"
+    },
+    "outro_ding": {
+      "file": "ding.wav",
+      "preferred_file": "outro_ding.wav",
+      "volume_db": -18.0,
+      "license": "CC0-1.0 / hatakey_owned",
+      "usage": "Duy nhất 1 sting gọn tại +0.55s của HatakeyOutro"
+    }
+  }
+}

@@ -1,0 +1,180 @@
+/* Module dùng chung HatakeyOutro V5 (2.5s, 1080x1920)
+ * - Trích xuất path vector từ chính hatakey_logo.svg (màu xanh gốc #0CAD4B),
+ *   chạy stroke-dashoffset rồi cross-fade pixel-exact sang hatakey_logo.png (sai lệch = 0).
+ * - Mọi chữ phụ >= 36px, nằm gọn lề >= 40px, tâm thị giác y = 320..980.
+ */
+#hatakey-outro {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  z-index: 90;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 38%, #0E223D 0%, #071120 58%, #040913 100%);
+  opacity: 0;
+  visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#hatakey-outro .ho-pcb-svg {
+  position: absolute;
+  inset: 0;
+  width: 1080px;
+  height: 1920px;
+  pointer-events: none;
+}
+
+#hatakey-outro .ho-center {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 0 72px 460px;
+  text-align: center;
+}
+
+#hatakey-outro .ho-badge-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+#hatakey-outro .ho-halo {
+  position: absolute;
+  width: 540px;
+  height: 310px;
+  border-radius: 999px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(12, 173, 75, 0.42) 0%,
+    rgba(0, 229, 255, 0.22) 45%,
+    transparent 74%
+  );
+  pointer-events: none;
+}
+
+#hatakey-outro .ho-logo-card {
+  position: relative;
+  padding: 28px 46px;
+  border-radius: 36px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 2px solid rgba(34, 229, 139, 0.68);
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.52),
+    0 0 36px rgba(12, 173, 75, 0.32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#hatakey-outro .ho-logo-stage {
+  position: relative;
+  width: 380px;
+  height: 205px;
+}
+
+#hatakey-outro .ho-logo-svg-wrap {
+  position: absolute;
+  inset: 0;
+  width: 380px;
+  height: 205px;
+}
+
+#hatakey-outro .ho-logo-svg-wrap svg {
+  width: 380px;
+  height: 205px;
+  display: block;
+}
+
+#hatakey-outro .ho-logo-png {
+  position: absolute;
+  inset: 0;
+  width: 380px;
+  height: 205px;
+  object-fit: contain;
+  display: block;
+  filter: none !important;
+  opacity: 0;
+}
+
+#hatakey-outro .ho-brand {
+  font-size: 58px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: #FFFFFF;
+  text-shadow: 0 8px 26px rgba(0, 0, 0, 0.65);
+}
+
+#hatakey-outro .ho-divider {
+  width: 340px;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0CAD4B, #00E5FF, #0CAD4B);
+  transform-origin: center;
+}
+
+#hatakey-outro .ho-domain {
+  font-size: 50px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #22E58B;
+  text-shadow: 0 6px 22px rgba(0, 0, 0, 0.60);
+}
+
+#hatakey-outro .ho-services {
+  margin-top: 4px;
+  padding: 14px 34px;
+  border-radius: 999px;
+  background: rgba(12, 26, 46, 0.90);
+  border: 2px solid rgba(0, 229, 255, 0.45);
+  font-size: 38px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: #EAF4FF;
+  letter-spacing: 0.01em;
+}
+
+/* V5.5b: Theme sáng light_editorial cho HatakeyOutro (đạt R14 YAVG >= 150, giữ logo #0CAD4B pixel-exact) */
+body[data-theme="light_editorial"] #hatakey-outro {
+  background: radial-gradient(circle at 50% 38%, #FFFFFF 0%, #F1F6FC 58%, #E4EEF9 100%);
+}
+body[data-theme="light_editorial"] #hatakey-outro .ho-halo {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(12, 173, 75, 0.24) 0%,
+    rgba(2, 132, 199, 0.14) 48%,
+    transparent 74%
+  );
+}
+body[data-theme="light_editorial"] #hatakey-outro .ho-logo-card {
+  background: #FFFFFF;
+  border: 2.5px solid rgba(12, 173, 75, 0.52);
+  box-shadow:
+    0 18px 42px rgba(15, 23, 42, 0.12),
+    0 0 24px rgba(12, 173, 75, 0.14);
+}
+body[data-theme="light_editorial"] #hatakey-outro .ho-brand {
+  color: #0F172A;
+  text-shadow: none;
+}
+body[data-theme="light_editorial"] #hatakey-outro .ho-divider {
+  background: linear-gradient(90deg, #0CAD4B, #0284C7, #0CAD4B);
+}
+body[data-theme="light_editorial"] #hatakey-outro .ho-domain {
+  color: #0CAD4B;
+  text-shadow: none;
+}
+body[data-theme="light_editorial"] #hatakey-outro .ho-services {
+  background: #FFFFFF;
+  border: 2px solid rgba(12, 173, 75, 0.45);
+  color: #1E293B;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}

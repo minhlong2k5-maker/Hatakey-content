@@ -1,0 +1,73 @@
+{
+  "max_items_per_source": 5,
+  "sources": [
+    {
+      "name": "JLCPCB Blog",
+      "type": "html",
+      "url": "https://jlcpcb.com/blog",
+      "link_pattern": "jlcpcb.com/blog/",
+      "allowed_channels": ["web", "fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "Altium Resources",
+      "type": "html",
+      "url": "https://resources.altium.com/pcb-design",
+      "link_pattern": "resources.altium.com/p/",
+      "allowed_channels": ["web", "fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "PCBWay Blog",
+      "type": "html",
+      "url": "https://www.pcbway.com/blog/",
+      "link_pattern": "pcbway.com/blog/",
+      "allowed_channels": ["web", "fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "All About Circuits Technical Articles",
+      "type": "html",
+      "url": "https://www.allaboutcircuits.com/technical-articles/",
+      "link_pattern": "allaboutcircuits.com/technical-articles/",
+      "allowed_channels": ["web", "fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "Sierra Circuits PCB Blog",
+      "type": "html",
+      "url": "https://www.protoexpress.com/blog/",
+      "link_pattern": "protoexpress.com/blog/",
+      "allowed_channels": ["web", "fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "Hackaday Blog",
+      "type": "rss",
+      "url": "https://hackaday.com/blog/feed/",
+      "allowed_channels": ["fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "Hackster.io News",
+      "type": "rss",
+      "url": "https://www.hackster.io/news.rss",
+      "allowed_channels": ["fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "JLCPCB YouTube",
+      "type": "youtube",
+      "url": "https://www.youtube.com/@JLCPCB/videos",
+      "allowed_channels": ["fb", "video"],
+      "enabled": true
+    },
+    {
+      "name": "Phil's Lab YouTube",
+      "type": "youtube",
+      "url": "https://www.youtube.com/@PhilsLab",
+      "allowed_channels": ["fb", "video"],
+      "enabled": true
+    }
+  ]
+}

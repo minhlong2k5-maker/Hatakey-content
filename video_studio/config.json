@@ -1,0 +1,123 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "scene_gap_sec": 0.2,
+  "theme": "dark",
+  "bgm_preset": "default",
+  "tts_provider": "edge",
+  "recorded_audio_path": "",
+  "edge_voice": "vi-VN-NamMinhNeural",
+  "edge_rate": "+12%",
+  "edge_pitch": "+0Hz",
+  "elevenlabs_model_id": "eleven_flash_v2_5",
+  "transition": {
+    "type": "hard-cut",
+    "duration_sec": 0.0
+  },
+  "bgm_volume_db": -16.5,
+  "audio": {
+    "sample_rate": 48000,
+    "bitrate": "192k",
+    "fade_out_sec": 1.0,
+    "loudnorm_i": -14,
+    "loudnorm_tp": -1.5,
+    "bgm_idle_below_voice_db": 7.5,
+    "bgm_speech_below_voice_db": 16.5,
+    "ducking": {
+      "threshold": 0.02,
+      "ratio": 4.5,
+      "attack_ms": 25,
+      "release_ms": 340,
+      "makeup": 1
+    },
+    "bgm_voice_carve_db": -3.5,
+    "sfx_volumes_db": {
+      "data_blip": -19.0,
+      "ui_click_crisp": -19.0,
+      "whoosh_tech": -18.5,
+      "wipe_digital": -19.0,
+      "pop_soft": -20.0,
+      "counter_tick": -20.0,
+      "reveal_chime": -18.5,
+      "outro_ding": -18.0,
+      "whoosh": -19.0,
+      "pop": -20.0,
+      "ding": -18.0,
+      "tick": -21.0,
+      "chime": -19.0
+    }
+  },
+  "logo": {
+    "x": 40,
+    "y": 170,
+    "width": 120,
+    "opacity": 0.92
+  },
+  "subtitle_styles": {
+    "sub": {
+      "font_name": "Segoe UI",
+      "font_size": 68,
+      "bold": -1,
+      "primary_colour": "&H0000E5FF",
+      "secondary_colour": "&H00FFFFFF",
+      "outline_colour": "&H00000000",
+      "back_colour": "&H80000000",
+      "outline": 4,
+      "shadow": 2,
+      "alignment": 2,
+      "margin_l": 90,
+      "margin_r": 90,
+      "margin_v": 520,
+      "max_lines": 2,
+      "max_chars_per_line": 32,
+      "karaoke_enabled": true
+    },
+    "title": {
+      "font_name": "Segoe UI",
+      "font_size": 74,
+      "bold": -1,
+      "primary_colour": "&H0000E5FF",
+      "secondary_colour": "&H0000E5FF",
+      "outline_colour": "&H00000000",
+      "back_colour": "&H80000000",
+      "outline": 5,
+      "shadow": 2,
+      "alignment": 8,
+      "margin_l": 200,
+      "margin_r": 200,
+      "margin_v": 260,
+      "duration_sec": 2.5
+    },
+    "intro_badge": {
+      "font_name": "Segoe UI",
+      "font_size": 36,
+      "bold": -1,
+      "primary_colour": "&H004BAC0B",
+      "secondary_colour": "&H004BAC0B",
+      "outline_colour": "&H00000000",
+      "back_colour": "&H90000000",
+      "outline": 3,
+      "shadow": 1,
+      "alignment": 8,
+      "margin_l": 200,
+      "margin_r": 200,
+      "margin_v": 200
+    },
+    "overlay": {
+      "font_name": "Segoe UI",
+      "font_size": 52,
+      "bold": -1,
+      "primary_colour": "&H00FFFFFF",
+      "secondary_colour": "&H00FFFFFF",
+      "outline_colour": "&H00101010",
+      "back_colour": "&H90000000",
+      "outline": 4,
+      "shadow": 2,
+      "alignment": 8,
+      "margin_l": 100,
+      "margin_r": 100,
+      "margin_v": 420
+    }
+  }
+}

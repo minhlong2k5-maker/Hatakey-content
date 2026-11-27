@@ -1,0 +1,12 @@
+{
+  "name": "hatakey-video-hyperframes",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated HyperFrames (Apache-2.0) HTML/SVG/GSAP shot renderer driven by Python timeline.json",
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "hyperframes": "0.9.93",
+    "lottie-web": "^5.13.0"
+  }
+}

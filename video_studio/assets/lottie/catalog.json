@@ -1,0 +1,34 @@
+{
+  "schema_version": "5.3",
+  "description": "Kho Motion Graphics chuẩn Lottie JSON dùng chung cho Hatakey Video Studio (V5.3). Có thể mở rộng trực tiếp bằng LottieFiles Creator MCP (https://lottiefiles.com/mcp).",
+  "animations": {
+    "tech_pulse": {
+      "name": "tech_pulse",
+      "file": "tech_pulse.json",
+      "path": "video_studio/assets/lottie/tech_pulse.json",
+      "label": "Tech Signal Pulse",
+      "category": "tech",
+      "fps": 30,
+      "frames": 60,
+      "width": 240,
+      "height": 240,
+      "loop": true,
+      "license": "Hatakey Internal (MIT-compatible)",
+      "source": "hatakey_lottie_builtin"
+    },
+    "check_badge": {
+      "name": "check_badge",
+      "file": "check_badge.json",
+      "path": "video_studio/assets/lottie/check_badge.json",
+      "label": "Verified Check Badge",
+      "category": "status",
+      "fps": 30,
+      "frames": 60,
+      "width": 240,
+      "height": 240,
+      "loop": false,
+      "license": "Hatakey Internal (MIT-compatible)",
+      "source": "hatakey_lottie_builtin"
+    }
+  }
+}
